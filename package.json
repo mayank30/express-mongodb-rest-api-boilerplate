@@ -23,8 +23,8 @@
     "rest"
   ],
   "scripts": {
-    "start": "NODE_PATH=./src node ./src",
-    "start:local": "NODE_PATH=./src nodemon ./src",
+    "start": "node init && NODE_PATH=./src node ./src",
+    "start:local": "node init && NODE_PATH=./src nodemon ./src",
     "lint": "eslint --debug ./src",
     "lint:write": "eslint --debug ./src --fix"
   },
